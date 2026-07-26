@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run cppcheck
+        uses: deep-soft/cppcheck-action@v1
+        with:
+          enable: warning,performance,portability
+          exclude: Drivers/ Middlewares/ X-CUBE-AI/
+          args: --inline-suppr --suppress=missingIncludeSystem
+
+      - name: Check clang-format
+        uses: jidicula/clang-format-action@v4
+        with:
+          clang-format-version: '18'
+          exclude-regex: '(Drivers|Middlewares|X-CUBE-AI|HARDWARE)/.*'
+
+  size-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check for large files
+        run: |
+          echo "Files > 500KB in HEAD:"
+          git ls-tree -r -l HEAD | awk '$4 > 512000 {print $4/1024 "KB", $5}'

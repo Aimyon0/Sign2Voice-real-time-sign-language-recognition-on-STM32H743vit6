@@ -3,6 +3,7 @@
 [![Platform](https://img.shields.io/badge/platform-STM32H743VIT6-blue)](https://www.st.com/en/microcontrollers-microprocessors/stm32h743vi.html)
 [![Framework](https://img.shields.io/badge/framework-FreeRTOS%20%2B%20LVGL%20v9-orange)](https://lvgl.io/)
 [![AI](https://img.shields.io/badge/AI-X--CUBE--AI%20INT8-green)](https://www.st.com/en/embedded-software/x-cube-ai.html)
+[![CI](https://github.com/Aimyon0/Sign2Voice/actions/workflows/ci.yml/badge.svg)](https://github.com/Aimyon0/Sign2Voice/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 > **Real-time, fully offline hand gesture recognition on an STM32 microcontroller.**
