@@ -34,44 +34,12 @@ virtualFolder:
                 - path: ../Core/Src/stm32h7xx_it.c
                 - path: ../Core/Src/stm32h7xx_hal_msp.c
                 - path: ../Core/Src/stm32h7xx_hal_timebase_tim.c
-                - path: ../Core/Src/menu.c
-              folders: []
-            - name: App
-              files:
-                - path: ../App/gesture_app.c
-                - path: ../App/app_init.c
-              folders: []
-            - name: Service
-              files:
-                - path: ../Service/ai_service.c
-                - path: ../Service/camera_service.c
-                - path: ../Service/audio_service.c
-                - path: ../Service/ui_service.c
-                - path: ../Service/watchdog.c
-              folders: []
-            - name: Config
-              files:
-                - path: ../Config/config.c
-              folders: []
-            - name: Debug
-              files:
-                - path: ../Debug/log.c
-              folders: []
-            - name: Storage
-              files:
-                - path: ../Storage/flash_storage.c
               folders: []
             - name: X-CUBE-AI
               files: []
               folders:
                 - name: App
                   files:
-                    - path: ../X-CUBE-AI/App/gesture.c
-                    - path: ../X-CUBE-AI/App/gesture_data.c
-                    - path: ../X-CUBE-AI/App/gesture_data_params.c
-                    - path: ../X-CUBE-AI/App/gesture_finetuned.c
-                    - path: ../X-CUBE-AI/App/gesture_finetuned_data.c
-                    - path: ../X-CUBE-AI/App/gesture_finetuned_data_params.c
                     - path: ../X-CUBE-AI/App/app_x-cube-ai.c
                   folders: []
     - name: Drivers
@@ -417,7 +385,7 @@ virtualFolder:
       folders: []
     - name: Lib
       files:
-        - path: ../Middlewares/ST/AI/Lib/NetworkRuntime1020_CM7_Keil.lib
+        - path: ../Middlewares/ST/AI/Lib/NetworkRuntime1010_CM7_Keil.lib
       folders: []
     - name: Doc
       files:
@@ -436,12 +404,6 @@ targets:
         - LV_CONF_INCLUDE_SIMPLE
       incList:
         - ../Core/Inc
-        - ../App
-        - ../Service
-        - ../Common
-        - ../Debug
-        - ../Config
-        - ../Storage
         - ../Drivers/STM32H7xx_HAL_Driver/Inc
         - ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy
         - ../Drivers/CMSIS/Device/ST/STM32H7xx/Include
